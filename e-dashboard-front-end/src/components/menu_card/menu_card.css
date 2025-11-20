@@ -1,0 +1,107 @@
+/* Root Card */
+.menu-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+/* Image */
+.menu-card-image-box {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  background: #f3f4f6;
+  overflow: hidden;
+}
+
+.menu-card-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Body */
+.menu-card-body {
+  padding: 16px;
+}
+
+/* Title */
+.menu-card-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #111827;
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Select Row */
+.menu-card-row {
+  margin-top: 12px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Dropdowns */
+.menu-select {
+  height: 36px;
+  padding: 0 8px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  background: #fff;
+  font-size: 14px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+  outline: none;
+}
+
+.menu-select:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.4);
+}
+
+/* Price */
+.menu-price {
+  margin-left: auto;
+  font-size: 14px;
+  font-weight: 600;
+  color: #111827;
+}
+
+/* Button */
+.menu-add-btn {
+  margin-top: 16px;
+  width: 100%;
+  padding: 10px;
+  background: #059669;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.menu-add-btn:hover {
+  background: #047857;
+}
+
+.menu-add-btn:focus {
+  outline: 2px solid #059669;
+  outline-offset: 2px;
+}
+
+.menu-card-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 12px;
+}
+
+.menu-card-qty-size {
+  display: flex;
+  gap: 8px;
+}

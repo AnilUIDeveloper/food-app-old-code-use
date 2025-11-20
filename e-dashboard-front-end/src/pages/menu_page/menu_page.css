@@ -1,0 +1,25 @@
+.menu-grid {
+  display: flex;
+  align-items: stretch;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  max-width: 1600px;
+  margin: auto;
+  gap: 20px;
+}
+
+.menu-card {
+  /* flex: 1 0 calc((100% / 3) - 40px); */
+  width: calc((100% - 46px) / 3);
+}
+
+.menu-card .menu-card-image-wrapper {
+  height: 180px;
+}
+
+.menu-category-title {
+  text-align: center;
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}

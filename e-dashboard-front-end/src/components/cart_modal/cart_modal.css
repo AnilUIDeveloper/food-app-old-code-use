@@ -1,0 +1,151 @@
+/* Overlay */
+.cart-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* Modal */
+.cart-modal {
+  width: 100%;
+  max-width: 900px;
+  background: #1a1a1a;
+  color: #eee;
+  border: 1px solid #3a3a3a;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+  position: relative;
+}
+
+/* Header */
+.cart-header {
+  padding: 14px 20px;
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #3a3a3a;
+}
+
+.cart-header h3 {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.close-btn {
+  height: 32px;
+  width: 32px;
+  border-radius: 6px;
+  background: #e63946;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+.cart-close-btn {
+  width: 30px;
+  height: 30px;
+  background: #d62839;
+}
+.close-btn:hover {
+  background: #d62839;
+}
+
+/* Content */
+.cart-content {
+  padding: 20px;
+  overflow-x: auto;
+}
+
+/* Table */
+.cart-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.cart-table th {
+  color: #ccc;
+  font-weight: 600;
+  padding-bottom: 10px;
+  text-align: left;
+}
+
+.cart-table td {
+  padding: 12px 10px;
+  border-top: 1px solid #2c2c2c;
+}
+
+.empty-cart {
+  text-align: center;
+  padding: 20px;
+  color: #bbb;
+}
+
+/* Remove button */
+.remove-btn {
+  height: 32px;
+  width: 32px;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+}
+
+.remove-btn:hover {
+  background: #2a2a2a;
+}
+
+/* Total */
+.cart-total {
+  margin-top: 20px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+/* Actions */
+.cart-actions {
+  margin-top: 20px;
+  display: flex;
+  gap: 12px;
+}
+
+.checkout-btn,
+.clear-btn {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.checkout-btn {
+  background: #059669;
+  color: white;
+}
+
+.checkout-btn:hover {
+  background: #047857;
+}
+
+.checkout-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.clear-btn {
+  background: #444;
+  color: #eee;
+}
+
+.clear-btn:hover {
+  background: #555;
+}
+
+.clear-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

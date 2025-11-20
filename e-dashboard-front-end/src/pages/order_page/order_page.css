@@ -1,0 +1,101 @@
+/* Container */
+.orders-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Order Group */
+.order-group {
+  margin-bottom: 40px;
+}
+
+.order-group-date {
+  font-size: 14px;
+  font-weight: 500;
+  color: #555;
+}
+
+.order-group-divider {
+  height: 1px;
+  background-color: #ccc;
+  margin: 10px 0 15px;
+}
+
+.order-items {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Card */
+.order-card {
+  display: flex;
+  max-width: 500px;
+  background-color: #2a2a2a;
+  border: 1px solid #3a3a3a;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0px 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+.order-card-image {
+  width: 130px;
+  height: 110px;
+  object-fit: cover;
+}
+
+.order-card-body {
+  flex: 1;
+  padding: 12px;
+}
+
+/* Text */
+.order-title {
+  color: #fff;
+  font-weight: 600;
+  margin: 0;
+}
+
+.order-meta {
+  margin-top: 4px;
+  font-size: 14px;
+  color: #ccc;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.order-qty {
+  font-weight: 600;
+}
+
+.order-size {
+  text-transform: capitalize;
+}
+
+.order-date {
+  font-size: 12px;
+  color: #888;
+}
+
+.order-amount {
+  margin-top: 8px;
+  font-weight: 600;
+  color: #fff;
+}
+
+/* No orders */
+.no-orders {
+  text-align: center;
+  color: #777;
+}
+
+/* Footer */
+.footer-text {
+  margin-top: 30px;
+  font-size: 12px;
+  color: #888;
+  text-align: center;
+}
