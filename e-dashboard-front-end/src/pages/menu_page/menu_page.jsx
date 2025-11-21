@@ -1,4 +1,4 @@
-import React, { useCallback } from "react";
+import { useCallback } from "react";
 import MenuCard from "../../components/menu_card/menu_card.jsx";
 import menuData from "../../data/menu";
 import { useCart } from "../../context/cart_context.jsx";
