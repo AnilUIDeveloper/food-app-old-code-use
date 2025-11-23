@@ -1,0 +1,135 @@
+/* src/components/menu_card/login/login.css */
+
+.form1 {
+  font-family: "Inter", sans-serif;
+  width: 450px;
+  height: max-content;
+  color: black;
+  font-size: 14px;
+  padding: 34px 20px;
+  border-radius: 10px;
+  border: 2px solid transparent;
+  background-image: linear-gradient(#f5f5f5, #f5f5f5),
+    linear-gradient(120deg, transparent 25%, #047857, #047857);
+  background-origin: padding-box, border-box;
+  background-clip: padding-box, border-box;
+  margin: 2rem auto;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.form1 form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 22px;
+  width: 100%;
+}
+
+.form1 span {
+  font-size: 24px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 10px;
+  text-align: center;
+  display: block;
+}
+
+.form1 .inputBox {
+  position: relative;
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.form1 input {
+  width: 100%;
+  color: #333;
+  padding: 10px;
+  outline: none;
+  border-radius: 4px;
+  border: 1px solid #047857;
+  background-color: transparent;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+}
+
+.form1 input:focus {
+  border-color: #047857;
+  box-shadow: 0 0 0 2px rgba(4, 120, 87, 0.2);
+}
+
+.form1 .inputBox label {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  color: #666;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  pointer-events: none;
+  background-color: #f5f5f5;
+  padding: 0 5px;
+  border-radius: 3px;
+}
+
+.form1 .inputBox input:focus ~ label,
+.form1 .inputBox input:not(:placeholder-shown) ~ label {
+  top: -10px;
+  left: 10px;
+  font-size: 12px;
+  color: #047857;
+  background-color: #f5f5f5;
+  padding: 0 5px;
+}
+
+.form1 button {
+  width: 100%;
+  color: #fff;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+  padding: 12px;
+  border-radius: 4px;
+  background-color: #047857;
+  transition: background-color 0.3s ease;
+  margin-top: 10px;
+}
+
+.form1 button:hover {
+  background-color: #035c46;
+}
+
+.form1 p {
+  text-align: center;
+  font-size: 14px;
+  margin-top: 12px;
+  color: rgb(176, 181, 190);
+}
+
+.form1 p a {
+  color: #047857;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.form1 p a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive adjustments */
+@media (max-width: 480px) {
+  .form1 {
+    width: 90%;
+    padding: 25px 15px;
+  }
+
+  .form1 form {
+    gap: 18px;
+  }
+
+  .form1 input {
+    padding: 8px;
+  }
+}

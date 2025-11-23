@@ -1,0 +1,208 @@
+/* src/components/menu_card/signUp/signUp.css */
+
+.form1 {
+  font-family: "Inter", sans-serif;
+  width: 450px;
+  height: max-content;
+  color: black;
+  font-size: 14px;
+  padding: 34px 20px;
+  border-radius: 10px;
+  border: 2px solid transparent;
+  background-image: linear-gradient(#f5f5f5, #f5f5f5),
+    linear-gradient(120deg, transparent 25%, #047857, #047857);
+  background-origin: padding-box, border-box;
+  background-clip: padding-box, border-box;
+  margin: 2rem auto;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.form1 form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 22px;
+  width: 100%;
+}
+
+.form1 span {
+  font-size: 20px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 10px;
+  text-align: center;
+  display: block;
+}
+
+.form1 .inputBox {
+  position: relative;
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.form1 input {
+  width: 100%;
+  color: #333;
+  padding: 10px;
+  outline: none;
+  border-radius: 4px;
+  border: 1px solid #047857;
+  background-color: transparent;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+}
+
+.form1 input:focus {
+  border-color: #047857;
+  box-shadow: 0 0 0 2px rgba(90, 40, 204, 0.2);
+}
+
+.form1 .inputBox label {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  color: #666;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  pointer-events: none;
+  background-color: #f5f5f5;
+  padding: 0 5px;
+  border-radius: 3px;
+}
+
+.form1 .inputBox input:focus ~ label,
+.form1 .inputBox input:not(:placeholder-shown) ~ label {
+  top: -10px;
+  left: 10px;
+  font-size: 12px;
+  color: #047857;
+  background-color: #f5f5f5;
+  padding: 0 5px;
+}
+
+.form1 button {
+  width: 100%;
+  color: #fff;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+  padding: 10px;
+  border-radius: 4px;
+  background-color: #047857;
+  transition: background-color 0.3s ease;
+  margin-top: 10px;
+}
+
+.form1 button:hover {
+  background-color: #047857;
+}
+
+.form1 p {
+  text-align: center;
+  font-size: 12px;
+  margin-top: 12px;
+  color: rgb(176, 181, 190);
+}
+/* Add these styles to your existing signUp.css */
+
+.inputBox {
+  position: relative;
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+.error-message {
+  color: #e53e3e;
+  font-size: 12px;
+  margin-top: 4px;
+  text-align: left;
+  width: 100%;
+}
+
+input.error {
+  border-color: #e53e3e;
+}
+
+.form-error {
+  background-color: #fff5f5;
+  border-left: 4px solid #e53e3e;
+  padding: 8px 12px;
+  margin-bottom: 16px;
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+.form1 p a {
+  color: #047857;
+  font-size: 12px;
+  font-weight: 500;
+  padding-left: 3px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.form1 p a:hover {
+  text-decoration: underline;
+  color: #047857;
+}
+
+/* Responsive adjustments */
+@media (max-width: 480px) {
+  .form1 {
+    width: 90%;
+    padding: 25px 15px;
+  }
+
+  .form1 form {
+    gap: 18px;
+  }
+
+  .form1 input {
+    padding: 8px;
+  }
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.modal-box {
+  background: white;
+  padding: 30px;
+  width: 340px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0px 0px 10px #0003;
+}
+
+.modal-box h2 {
+  color: green;
+  margin-bottom: 10px;
+}
+
+.login-btn {
+  padding: 10px 20px;
+  background: #007bff;
+  border: none;
+  color: white;
+  cursor: pointer;
+  border-radius: 6px;
+  margin-top: 15px;
+  font-size: 16px;
+}
+
+.login-btn:hover {
+  background: #0056b3;
+}

@@ -1,8 +1,8 @@
 import "./App.css";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
-import SignUp from "./components/SignUp";
+import SignUp from "./components/menu_card/signUp/SignUp";
 import PrivateComponent from "./components/PrivateComponent";
-import Login from "./components/Login";
+import Login from "./components/menu_card/login/Login";
 import AddProduct from "./components/AddProduct";
 import ProductList from "./components/ProductList";
 import UpdateProduct from "./components/UpdateComponent";
